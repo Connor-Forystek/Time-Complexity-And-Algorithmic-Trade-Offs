@@ -1,3 +1,8 @@
+//Connor Forystek
+//December 1st, 2025
+//Purpose: To answer all questions in the Algorithmic Complexity Lab: Analysis Questions
+//Assignment: Time Complexity And Algorithmic Trade-Offs
+
 #include <iostream>
 #include <string>
 #include <stdexcept>
